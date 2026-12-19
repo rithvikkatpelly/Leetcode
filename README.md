@@ -101,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0481-magical-string](https://github.com/rithvikkatpelly/Leetcode/tree/master/0481-magical-string) |
 | [0482-license-key-formatting](https://github.com/rithvikkatpelly/Leetcode/tree/master/0482-license-key-formatting) |
 | [0520-detect-capital](https://github.com/rithvikkatpelly/Leetcode/tree/master/0520-detect-capital) |
+| [0541-reverse-string-ii](https://github.com/rithvikkatpelly/Leetcode/tree/master/0541-reverse-string-ii) |
 | [0686-repeated-string-match](https://github.com/rithvikkatpelly/Leetcode/tree/master/0686-repeated-string-match) |
 | [0720-longest-word-in-dictionary](https://github.com/rithvikkatpelly/Leetcode/tree/master/0720-longest-word-in-dictionary) |
 | [0796-rotate-string](https://github.com/rithvikkatpelly/Leetcode/tree/master/0796-rotate-string) |
@@ -402,6 +403,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0360-sort-transformed-array](https://github.com/rithvikkatpelly/Leetcode/tree/master/0360-sort-transformed-array) |
 | [0443-string-compression](https://github.com/rithvikkatpelly/Leetcode/tree/master/0443-string-compression) |
 | [0481-magical-string](https://github.com/rithvikkatpelly/Leetcode/tree/master/0481-magical-string) |
+| [0541-reverse-string-ii](https://github.com/rithvikkatpelly/Leetcode/tree/master/0541-reverse-string-ii) |
 | [0633-sum-of-square-numbers](https://github.com/rithvikkatpelly/Leetcode/tree/master/0633-sum-of-square-numbers) |
 | [1768-merge-strings-alternately](https://github.com/rithvikkatpelly/Leetcode/tree/master/1768-merge-strings-alternately) |
 | [1861-rotating-the-box](https://github.com/rithvikkatpelly/Leetcode/tree/master/1861-rotating-the-box) |
