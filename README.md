@@ -363,6 +363,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2364-count-number-of-bad-pairs](https://github.com/rithvikkatpelly/Leetcode/tree/master/2364-count-number-of-bad-pairs) |
 | [2898-maximum-linear-stock-score](https://github.com/rithvikkatpelly/Leetcode/tree/master/2898-maximum-linear-stock-score) |
 | [2940-find-building-where-alice-and-bob-can-meet](https://github.com/rithvikkatpelly/Leetcode/tree/master/2940-find-building-where-alice-and-bob-can-meet) |
+| [2951-find-the-peaks](https://github.com/rithvikkatpelly/Leetcode/tree/master/2951-find-the-peaks) |
 | [3115-maximum-prime-difference](https://github.com/rithvikkatpelly/Leetcode/tree/master/3115-maximum-prime-difference) |
 | [3242-design-neighbor-sum-service](https://github.com/rithvikkatpelly/Leetcode/tree/master/3242-design-neighbor-sum-service) |
 | [3589-count-prime-gap-balanced-subarrays](https://github.com/rithvikkatpelly/Leetcode/tree/master/3589-count-prime-gap-balanced-subarrays) |
@@ -1225,4 +1226,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/rithvikkatpelly/Leetcode/tree/master/1913-maximum-product-difference-between-two-pairs) |
+## Enumeration
+|  |
+| ------- |
+| [2951-find-the-peaks](https://github.com/rithvikkatpelly/Leetcode/tree/master/2951-find-the-peaks) |
 <!---LeetCode Topics End-->
